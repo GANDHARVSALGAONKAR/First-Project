@@ -1,0 +1,51 @@
+.text1
+{
+    padding-top: 100px;
+    padding-left: 400px;
+}
+
+.text2
+{
+    padding-inline-end: 50px;
+    padding-inline-start: 50px;
+}
+
+.container1
+{
+    margin-top: 150px;
+}
+
+.foot1
+{    
+    text-align: center;
+}
+
+.foot2
+{
+    text-align: center;
+}
+
+.foot3
+{
+    text-align: center;
+}
+
+a
+{
+    text-decoration: none;
+}
+
+.button {
+   display: inline-block;
+   background-color: #4CAF50;
+   color: white;
+   padding: 10px 20px; 
+   text-align: center; 
+   text-decoration: none; 
+   border-radius: 5px; 
+   font-size: 16px; 
+   cursor: pointer;
+ }
+ .button:hover {
+   background-color: #45a049; 
+ }
